@@ -1,0 +1,34 @@
+https://chatgpt.com/c/6b0ab9bd-2c28-83ee-a400-619685552b05
+
+1. Total records
+SELECT COUNT(*) FROM observations;
+
+
+2. Observation status check
+SELECT status, COUNT(*)
+FROM observations
+GROUP BY status;
+
+
+3. Unique patients count
+SELECT COUNT(DISTINCT subject_reference)
+FROM observations;
+
+
+4. Saare records dekhna
+SELECT * FROM observations;
+
+
+5. Original FHIR JSON resource dekhna
+SELECT resource_json
+FROM observations
+LIMIT 1;
+
+
+VS Code mein project structure
+Desktop/
+└── MySQL/
+    ├── fhir.db
+    └── Observation.json
+
+
